@@ -4,7 +4,7 @@ const CONFIG = {
   name: "Nadia",
   whatsapp: "6287879545233",          // awali 62, tanpa +, spasi, atau 0
   anniversary: "2021-02-02",          // TAHUN-BULAN-TANGGAL jadian
-  music: "https://youtu.be/D-VytLhH-KE?si=YiJAFyc6J3qFttNR",          // jika file tidak ada, diputar melodi bawaan
+  music: "assets/music.mp3",          // jika file tidak ada, diputar melodi bawaan
   openingPhoto: "https://drive.google.com/file/d/1D9Jzrtqh8ZqwbHyjb7IkSX8wFimZJZmA/view?usp=drive_link",
   finalPhoto: "https://drive.google.com/file/d/1JIvbH8QS70uBzDBaor-NqJygOn2Vl8CF/view?usp=drive_link",
   galleryPhotos: [
