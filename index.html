@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Nadia❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+</head>
+<body class="locked">
+<div id="fx" aria-hidden="true"></div>
+
+<section id="opening">
+  <figure class="polaroid hero"><img data-photo="openingPhoto" alt="Foto kita"></figure>
+  <h1>Hi, <span id="name">Sayang</span> ❤️</h1>
+  <p>Aku membuat sesuatu yang spesial, hanya untukmu...</p>
+  <button class="btn" id="open">Buka Kejutanmu ❤️</button>
+</section>
+
+<main id="main" hidden>
+  <nav>
+    <a href="#memories">Kenangan</a><a href="#story">Jarak Kita</a><a href="#letter">Surat Cinta</a><a href="#reasons">Alasanku</a><a href="#message">Kirim Pesan</a>
+  </nav>
+  <header class="reveal">
+    <h1>Untuk Orang Paling Istimewa di Hidupku</h1>
+    <p>Mungkin ini hanya kenangan sederhana, tetapi setiap hal kecil di dalamnya dibuat dengan cinta, hanya untukmu.</p>
+  </header>
+  <section id="memories" class="reveal"><h2>Kenangan Kita</h2><div id="gallery" class="grid"></div></section>
+  <section id="story" class="reveal">
+    <h2>Jarak Kita</h2>
+    <p id="route"></p>
+    <div id="map" role="region" aria-label="Peta rute Bekasi ke Tegal"></div>
+    <p>Sejauh apa pun jaraknya, kamu tetap yang paling dekat di hatiku.</p>
+    <a class="btn" id="maplink" target="_blank" rel="noopener">Buka di Google Maps</a>
+  </section>
+  <section id="letter" class="reveal">
+    <h2>Sepucuk Surat Untukmu</h2>
+    <button id="envelope" aria-label="Buka surat"><span>❤️</span></button>
+    <div id="paper" hidden></div>
+  </section>
+  <section id="reasons" class="reveal"><h2>Alasan Aku Menyayangimu</h2><div id="cards" class="grid"></div></section>
+  <section id="counter" class="reveal">
+    <h2>Setiap hari bersamamu adalah babak indah yang baru.</h2>
+    <div class="nums">
+      <div><b id="y">0</b>tahun</div><div><b id="m">0</b>bulan</div><div><b id="d">0</b>hari</div>
+    </div>
+    <p><b id="total">0</b> hari bersama</p>
+  </section>
+  <section id="message" class="reveal glass">
+    <h2>Ada yang Ingin Kamu Sampaikan? 💌</h2>
+    <p>Kalau ada sesuatu yang ingin kamu sampaikan, jangan ragu untuk mengirim pesan kepadaku. Aku selalu siap mendengarkanmu.</p>
+    <textarea id="text" rows="4" placeholder="Tulis sesuatu untukku... ❤️" aria-label="Pesan"></textarea>
+    <button class="btn wa" id="send"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 1 1 8 19.300z"/><path d="M9 8c0 4 3 7 7 7l1-2-3-1-1 1c-1.500-.500-2.500-1.500-3-3l1-1-1-3z"/></svg> Kirim Pesan Ke Ayang</button>
+  </section>
+  <section id="final" class="reveal">
+    <h2>Terima Kasih Sudah Menjadi Bagian Hidupku ❤️</h2>
+    <figure class="polaroid hero"><img data-photo="finalPhoto" alt="Foto favorit kita" loading="lazy"></figure>
+    <p>Semoga kita selalu punya alasan untuk tersenyum, bertahan, dan terus memilih satu sama lain.</p>
+    <p class="script">Dari aku, yang selalu menyayangimu.</p>
+    <button class="btn" id="back">Kembali ke awal</button>
+  </section>
+</main>
+
+<div id="player" hidden><button id="play">⏸ Jeda</button><button id="mute">🔊 Bisukan</button></div>
+<dialog id="box"><img alt=""><p></p><button>Tutup</button></dialog>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
